@@ -7,7 +7,7 @@ export type DailyRow = {
   harry: string;
 };
 
-export const crawledAt = "2026年11月29日 04:40 JST";
+export const crawledAt = "2026年11月29日 15:12 JST";
 
 export const dailyRows: DailyRow[] = [
   {
